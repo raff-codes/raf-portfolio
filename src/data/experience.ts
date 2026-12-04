@@ -4,29 +4,28 @@ export const experience: ExperienceItem[] = [
   {
     id: 0,
     role: "Senior Full Stack Engineer (House Lead)",
-    company: "LUSH Digital",
+    company: "Lush Digital",
     period: "2023 - Present",
     description:
       "House Lead for a 9-person team (5 engineers, 3 QA, product) building the store and business apps used by Lush staff in 10+ countries across Europe, North America and Asia-Pacific.",
     responsibilities: [
-      "Created and architected the store stock-management platform (stock ledger, stocktakes, deliveries, wastage, ordering): a Turborepo monorepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway over 13 subgraphs. Used by about 2.2k store staff a month in 7+ countries, in 20 languages.",
-      "Cut product-catalogue queries by about 99% and gateway timeouts from 453 to 2 with a local-first sync engine (IndexedDB on web, SQLite on native).",
-      "Cut pod memory by about 40% by fixing a live-update (SSE) proxy memory leak that was killing Kubernetes pods, and traced production timeouts to GCP Cloud NAT port exhaustion (up to 812k dropped packets in 8 hours).",
-      "Created the platform behind Lush's staff portals (spa, booking, parties, loyalty), with a control service that forces app updates and switches on maintenance mode across Lush apps, plus a real-time notification service (GraphQL subscriptions over WebSocket/SSE).",
-      "Built shared identity and device infrastructure: an OAuth/OIDC + PKCE SDK, one sign-in across apps on store Android devices (Kotlin), and Expo native modules for Adyen terminals and a fleet of about 254 tablets.",
-      "Run the team's delivery (triage, code reviews, release and QA process, device fleet) and use product analytics to steer rebuilds, surfacing issues such as a 7.4s page load in Japan.",
+      "Created and architected the store stock-management platform (stock ledger, stocktakes, deliveries, wastage, ordering), the successor to the first-generation stock app I led: a Turborepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway in front of 13 existing backend subgraphs. Used by about 2.2k store staff a month in 7+ countries, in 20 languages. Its local-first sync engine cut product-catalogue queries by about 99% and gateway-timeout errors by over 90%.",
+      "Run delivery for the team: triage, code reviews, the release and QA process and the store-device fleet, using product analytics to set rebuild priorities (it surfaced a 7.4s page load in Japan and a sign-in bug that sent Japanese and German users to English).",
+      "Gave store staff one sign-in across every Lush app on a shared Android device: one internal app holds the session and serves it to the others (encrypted Kotlin ContentProvider), backed by an OAuth/OIDC + PKCE SDK. Designed and built PIN quick-login on top, so staff switch user on a shared tablet with a PIN, secured by device tokens, signed device proofs, encrypted PINs and revocation rules.",
+      "Created the platform behind Lush's booking and customer-care tools, on which the team builds the portals for spa treatments and bookings, events, parties and Lush Club loyalty, plus an Android app for running events. Built a control service that forces app updates and switches on maintenance mode across Lush apps, and a real-time notification service.",
+      "Ended out-of-memory pod restarts and cut pod memory by about 40% by fixing a live-update (SSE) proxy memory leak, and traced production timeouts to GCP Cloud NAT port exhaustion (up to 812k dropped packets in 8 hours).",
     ],
   },
   {
     id: 1,
     role: "Full Stack Developer",
-    company: "LUSH Digital",
+    company: "Lush Digital",
     period: "2022 - 2023",
     description:
-      "Main engineer on Lush's original store stock-management app (stock ledger, stocktakes, deliveries, wastage, ordering), and its top contributor from 2022 to 2026.",
+      "Main engineer on Lush's first-generation store stock-management app (stock ledger, stocktakes, deliveries, wastage, ordering), and its top contributor after promotion.",
     responsibilities: [
       "Built the web app (Next.js) and created its Expo/React Native companion app for store devices.",
-      "Built internal tools for e-commerce and customer service: a gift-box and fulfilment-site admin, the lush.com redirect tool, and a Zendesk chat order-tracking service.",
+      "Built internal tools for e-commerce and customer service: a gift-box and fulfilment-site admin, the lush.com redirect tool, a Zendesk chat order-tracking service and a RAG product-questions chatbot.",
       "Established Jest/React Testing Library patterns and mentored junior developers on React.",
     ],
   },

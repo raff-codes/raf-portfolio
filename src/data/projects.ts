@@ -4,15 +4,15 @@ export const projects: Project[] = [
   {
     title: "Store Stock Management Platform - Lush",
     description:
-      "Lush's in-store staff platform for stock, orders, deliveries, wastage and stocktakes, used by about 2.2k store staff a month across 7+ countries. Created and architected it: Next.js PWA, an Expo app for store tablets and payment terminals, and a GraphQL gateway over 13 subgraphs. Its local-first sync engine cut catalogue load by about 99%.",
+      "Lush's in-store staff platform for stock, orders, deliveries, wastage and stocktakes, used by about 2.2k store staff a month across 7+ countries. Created and architected it: Next.js PWA, an Expo app for store tablets and payment terminals, and a GraphQL gateway over 13 subgraphs. Its local-first sync engine cut product-catalogue queries by about 99%.",
     link: "https://lush.com",
     tags: ["Next.js", "React Native", "Expo", "GraphQL", "Hono", "IndexedDB", "SQLite", "GCP"],
     image: "/projects/sam.png",
   },
   {
-    title: "Remote App Control & Shared Sign-in - Lush",
+    title: "Shared Sign-in, PIN Login & App Control - Lush",
     description:
-      "Remote control plane for Lush staff apps: forces app updates and switches on maintenance mode across shared store devices. Comes with an OAuth/OIDC + PKCE SDK and one sign-in across every Lush app on a store Android device (Kotlin).",
+      "One sign-in across every Lush app on a shared store Android device: an internal app holds the session and serves it to the others (Kotlin), with PIN quick-login on top so staff switch user with a PIN, secured by device tokens, signed device proofs, encrypted PINs and revocation rules. Also an OAuth/OIDC + PKCE SDK and a control service that forces app updates and switches on maintenance mode remotely.",
     tags: ["Hono", "Next.js", "Expo", "Kotlin", "OAuth / PKCE", "PostgreSQL"],
   },
   {
