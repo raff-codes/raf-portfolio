@@ -7,15 +7,14 @@ export const experience: ExperienceItem[] = [
     company: "LUSH Digital",
     period: "2023 - Present",
     description:
-      "House Lead for a 9-person team (5 engineers, 3 QA, product) owning about 15 in-store, warehouse and customer-service apps used by Lush staff worldwide.",
+      "House Lead for a 9-person team (5 engineers, 3 QA, product) building the store and business apps used by Lush staff in 10+ countries across Europe, North America and Asia-Pacific.",
     responsibilities: [
-      "Created and architected SAM v2: a Turborepo monorepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway federating 13 subgraphs. Used by about 2.2k store staff a month across 7+ countries, in 20 languages.",
-      "Designed and shipped a local-first sync engine (IndexedDB on web, SQLite on native) that cut product-catalogue queries by about 99% and gateway timeouts from 453 to 2.",
-      "Traced production timeouts to GCP Cloud NAT port exhaustion (up to 812k dropped packets in 8 hours), and fixed a live-update (SSE) proxy memory leak that was killing Kubernetes pods. Pod memory fell by about 40%.",
-      "Created the platform for Lush's staff portals (Spa, Booking, Parties, Club loyalty) and Control Centre, which forces app updates, switches on maintenance mode and manages PIN quick-login across Lush apps.",
+      "Created and architected the store stock-management platform (stock ledger, stocktakes, deliveries, wastage, ordering): a Turborepo monorepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway over 13 subgraphs. Used by about 2.2k store staff a month in 7+ countries, in 20 languages.",
+      "Cut product-catalogue queries by about 99% and gateway timeouts from 453 to 2 with a local-first sync engine (IndexedDB on web, SQLite on native).",
+      "Cut pod memory by about 40% by fixing a live-update (SSE) proxy memory leak that was killing Kubernetes pods, and traced production timeouts to GCP Cloud NAT port exhaustion (up to 812k dropped packets in 8 hours).",
+      "Created the platform behind Lush's staff portals (spa, booking, parties, loyalty), with a control service that forces app updates and switches on maintenance mode across Lush apps, plus a real-time notification service (GraphQL subscriptions over WebSocket/SSE).",
       "Built shared identity and device infrastructure: an OAuth/OIDC + PKCE SDK, one sign-in across apps on store Android devices (Kotlin), and Expo native modules for Adyen terminals and a fleet of about 254 tablets.",
-      "Created a real-time notification service (GraphQL subscriptions over WebSocket/SSE), and replaced code copied between platforms with published packages for GraphQL, monitoring and tooling.",
-      "Run the team's delivery: triage, code reviews, the release and QA process, and device-fleet management, supported by AI-assisted reporting built on Linear and GitLab data.",
+      "Run the team's delivery (triage, code reviews, release and QA process, device fleet) and use product analytics to steer rebuilds, surfacing issues such as a 7.4s page load in Japan.",
     ],
   },
   {
@@ -24,11 +23,10 @@ export const experience: ExperienceItem[] = [
     company: "LUSH Digital",
     period: "2022 - 2023",
     description:
-      "Main engineer on SAM, the stock, stocktake, delivery, wastage and ordering app used by Lush stores. Top contributor from 2022 to 2026.",
+      "Main engineer on Lush's original store stock-management app (stock ledger, stocktakes, deliveries, wastage, ordering), and its top contributor from 2022 to 2026.",
     responsibilities: [
-      "Built SAM v1 (Next.js) and created its Expo/React Native companion app.",
-      "Created Box Brain, the admin for gift-box sizes, availability and fulfilment sites.",
-      "Built the lush.com Redirect Tool and the Zendesk chat order-tracking service.",
+      "Built the web app (Next.js) and created its Expo/React Native companion app for store devices.",
+      "Built internal tools for e-commerce and customer service: a gift-box and fulfilment-site admin, the lush.com redirect tool, and a Zendesk chat order-tracking service.",
       "Established Jest/React Testing Library patterns and mentored junior developers on React.",
     ],
   },

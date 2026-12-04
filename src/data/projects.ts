@@ -2,7 +2,7 @@ import type { Project } from './types';
 
 export const projects: Project[] = [
   {
-    title: "SAM v2 - Lush",
+    title: "Store Stock Management Platform - Lush",
     description:
       "Lush's in-store staff platform for stock, orders, deliveries, wastage and stocktakes, used by about 2.2k store staff a month across 7+ countries. Created and architected it: Next.js PWA, an Expo app for store tablets and payment terminals, and a GraphQL gateway over 13 subgraphs. Its local-first sync engine cut catalogue load by about 99%.",
     link: "https://lush.com",
@@ -10,9 +10,9 @@ export const projects: Project[] = [
     image: "/projects/sam.png",
   },
   {
-    title: "Control Centre & Shared Auth - Lush",
+    title: "Remote App Control & Shared Sign-in - Lush",
     description:
-      "Remote control plane for Lush staff apps: forces updates, switches on maintenance mode and manages PIN quick-login on shared store devices. Comes with an OAuth/OIDC + PKCE SDK and one sign-in across every Lush app on a store Android device (Kotlin).",
+      "Remote control plane for Lush staff apps: forces app updates and switches on maintenance mode across shared store devices. Comes with an OAuth/OIDC + PKCE SDK and one sign-in across every Lush app on a store Android device (Kotlin).",
     tags: ["Hono", "Next.js", "Expo", "Kotlin", "OAuth / PKCE", "PostgreSQL"],
   },
   {
@@ -26,14 +26,8 @@ export const projects: Project[] = [
   {
     title: "Wedsite.ai",
     description:
-      "Co-founded SaaS (2024–2026): multi-tenant wedding-website builder with a drag-and-drop editor, custom domains, RSVPs, a Stripe gift registry and 14 languages. Its AI assistant, WedBot, is a GPT-4o agent that edits sites and guest lists through tool calls, with per-plan token metering. Now closed.",
+      "Co-founded SaaS (2024–2026): multi-tenant wedding-website builder with a drag-and-drop editor, custom domains, RSVPs, a Stripe gift registry and 14 languages. Its AI assistant was a GPT-4o agent that edited sites and guest lists through tool calls, with per-plan token metering. Now closed.",
     tags: ["Next.js", "tRPC", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe", "OpenAI"],
-  },
-  {
-    title: "Plate",
-    description:
-      "Offline-first training and nutrition app with its own remote MCP server, secured with OAuth, so Claude can read training history and plan sessions. Includes conflict-free sync and a Bluetooth smart-scale driver.",
-    tags: ["Expo", "React Native", "Cloudflare Workers", "Hono", "D1", "MCP", "Clerk"],
   },
   {
     title: "Life in the UK",
@@ -69,9 +63,9 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Tailwind CSS", "package"],
   },
   {
-    title: "Lush AI",
+    title: "AI Product Assistant - Lush",
     description:
-      "AI Powered chatbot able to advice and answer questions on any Lush Product, built for customers and staff training.",
+      "RAG chatbot with vector search that answered questions about any Lush product, built for customers and staff training.",
     link: "https://lush.com",
     tags: ["Typescript", "Bun", "Vectors", "AI"],
   },
