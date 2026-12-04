@@ -3,11 +3,11 @@ import type { ExperienceItem } from './types';
 export const experience: ExperienceItem[] = [
   {
     id: 0,
-    role: "Senior Web Engineer (House Lead)",
+    role: "Senior Full Stack Engineer (House Lead)",
     company: "LUSH Digital",
     period: "2023 - Present",
     description:
-      "Lead engineer of a 9-person team (5 engineers, 3 QA, product) owning about 15 in-store, warehouse and customer-service apps used by Lush staff worldwide.",
+      "House Lead for a 9-person team (5 engineers, 3 QA, product) owning about 15 in-store, warehouse and customer-service apps used by Lush staff worldwide.",
     responsibilities: [
       "Created and architected SAM v2: a Turborepo monorepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway federating 13 subgraphs. Used by about 2.2k store staff a month across 7+ countries, in 20 languages.",
       "Designed and shipped a local-first sync engine (IndexedDB on web, SQLite on native) that cut product-catalogue queries by about 99% and gateway timeouts from 453 to 2.",
