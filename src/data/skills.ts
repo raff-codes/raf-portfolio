@@ -16,7 +16,7 @@ export const skills: Array<Omit<Skill, 'icon'> & { icon: IconName }> = [
   // Backend & Runtime
   { name: "Node.js", icon: "nodedotjs" },
   { name: "GraphQL", icon: "graphql" },
-  { name: "Apollo Federation", icon: "apollographql" },
+  { name: "GraphQL Federation", icon: "apollographql" },
   { name: "PostgreSQL", icon: "postgresql" },
   { name: "Redis", icon: "redis" },
 

@@ -3,18 +3,19 @@ import type { ExperienceItem } from './types';
 export const experience: ExperienceItem[] = [
   {
     id: 0,
-    role: "Senior Full Stack Engineer",
+    role: "Senior Web Engineer (House Lead)",
     company: "LUSH Digital",
     period: "2023 - Present",
     description:
-      "Led a team of 5 engineers while designing and optimising high-traffic systems handling 1200+ req/s with 99.9%+ uptime.",
+      "Lead engineer of a 9-person team (5 engineers, 3 QA, product) owning about 15 in-store, warehouse and customer-service apps used by Lush staff worldwide.",
     responsibilities: [
-      "Provided technical direction, ran 1-on-1s, and conducted performance reviews while staying hands-on with architecture and code.",
-      "Designed and optimised high-traffic systems with advanced caching, load balancing, and multi-region deployments (AWS ECS, GCP GKE).",
-      "Architected GraphQL supergraphs with Apollo Federation and event-driven backends (Pub/Sub, BullMQ), enabling modular API design across multiple teams.",
-      "Delivered £250k+ in annual cost savings through infrastructure optimisation, runtime benchmarking (Node.js, Bun, Hono), and resource-tuned Kubernetes clusters.",
-      "Built end-to-end observability with Sentry, Grafana/Prometheus, and GCP Monitoring; established CI/CD pipelines enabling a weekly release cadence.",
-      "Managed PostgreSQL databases with Drizzle ORM — schema design, query optimisation, indexing strategies, and zero-downtime migrations.",
+      "Created and architected SAM v2: a Turborepo monorepo with a Next.js PWA, an Expo/React Native app for store tablets and payment terminals, and a Hono + GraphQL gateway federating 13 subgraphs. Used by about 2.2k store staff a month across 7+ countries, in 20 languages.",
+      "Designed and shipped a local-first sync engine (IndexedDB on web, SQLite on native) that cut product-catalogue queries by about 99% and gateway timeouts from 453 to 2.",
+      "Traced production timeouts to GCP Cloud NAT port exhaustion (up to 812k dropped packets in 8 hours), and fixed a live-update (SSE) proxy memory leak that was killing Kubernetes pods. Pod memory fell by about 40%.",
+      "Created the platform for Lush's staff portals (Spa, Booking, Parties, Club loyalty) and Control Centre, which forces app updates, switches on maintenance mode and manages PIN quick-login across Lush apps.",
+      "Built shared identity and device infrastructure: an OAuth/OIDC + PKCE SDK, one sign-in across apps on store Android devices (Kotlin), and Expo native modules for Adyen terminals and a fleet of about 254 tablets.",
+      "Created a real-time notification service (GraphQL subscriptions over WebSocket/SSE), and replaced code copied between platforms with published packages for GraphQL, monitoring and tooling.",
+      "Run the team's delivery: triage, code reviews, the release and QA process, and device-fleet management, supported by AI-assisted reporting built on Linear and GitLab data.",
     ],
   },
   {
@@ -23,12 +24,12 @@ export const experience: ExperienceItem[] = [
     company: "LUSH Digital",
     period: "2022 - 2023",
     description:
-      "Built and shipped web applications using Next.js, React 18, and TypeScript serving global markets with full internationalisation support.",
+      "Main engineer on SAM, the stock, stocktake, delivery, wastage and ordering app used by Lush stores. Top contributor from 2022 to 2026.",
     responsibilities: [
-      "Developed internal shop management tools that streamlined day-to-day retail operations across multiple regions.",
-      "Created Edge workers for Lush.com URL routing, improving site performance and SEO.",
-      "Designed PostgreSQL schemas with performance-focused indexing; established Jest/RTL testing patterns adopted across the frontend team.",
-      "Mentored junior developers on React best practices and component composition patterns.",
+      "Built SAM v1 (Next.js) and created its Expo/React Native companion app.",
+      "Created Box Brain, the admin for gift-box sizes, availability and fulfilment sites.",
+      "Built the lush.com Redirect Tool and the Zendesk chat order-tracking service.",
+      "Established Jest/React Testing Library patterns and mentored junior developers on React.",
     ],
   },
   {
@@ -37,12 +38,12 @@ export const experience: ExperienceItem[] = [
     company: "Selected Group",
     period: "2019 - 2022",
     description:
-      "Led up to 15 engineers across an 11-product portfolio — introduced code sprints, code reviews, and shape-up methodologies that accelerated delivery.",
+      "Led up to 15 engineers across an 11-product portfolio. Introduced code sprints, code reviews and Shape Up.",
     responsibilities: [
       "Took over a stagnant consumer app, rebuilt the engineering team, and shipped resident-facing tools that increased user activity by 420%.",
       "Architected a cross-platform integration that drove a 285% increase in B2B sales.",
-      "Built and trained a UI/UX design function from scratch, directly improving sprint velocity and product quality.",
-      "Ran customer discovery interviews and translated pain points into prioritised engineering roadmaps.",
+      "Built and trained a UI/UX design function from scratch.",
+      "Ran customer discovery interviews and turned pain points into prioritised engineering roadmaps.",
     ],
   },
   {
@@ -51,9 +52,9 @@ export const experience: ExperienceItem[] = [
     company: "Diliviri.com",
     period: "2018 - 2019",
     description:
-      "Led a team of engineers building fleet dispatching software for food & retail companies; signed 25+ businesses at launch.",
+      "Led the engineers building fleet dispatching software for food and retail companies, and signed 25+ businesses at launch.",
     responsibilities: [
-      "Redirected the company from physical logistics to a pure-software product, improving driver efficiency by 45%.",
+      "Moved the company from physical logistics to a pure-software product, improving driver efficiency by 45%.",
     ],
   },
 ];
